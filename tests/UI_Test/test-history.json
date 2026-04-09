@@ -1,0 +1,124 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775717961911",
+      "timestamp": "2026-04-09T06:59:21.911Z"
+    },
+    {
+      "runId": "run-1775721811812",
+      "timestamp": "2026-04-09T08:03:31.812Z"
+    },
+    {
+      "runId": "run-1775722248809",
+      "timestamp": "2026-04-09T08:10:48.809Z"
+    },
+    {
+      "runId": "run-1775722306544",
+      "timestamp": "2026-04-09T08:11:46.544Z"
+    }
+  ],
+  "tests": {
+    "[chromium] orangehrm_add_unique_name.spec.js::test @smoke": [
+      {
+        "passed": true,
+        "duration": 28460,
+        "timestamp": "2026-04-09T07:00:39.890Z",
+        "runId": "run-1775717961911",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] orangehrm_update_user.spec.js::Update user and verify changes @smoke": [
+      {
+        "passed": true,
+        "duration": 45092,
+        "timestamp": "2026-04-09T07:00:39.890Z",
+        "runId": "run-1775717961911",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] orangelogin.spec.js::test": [
+      {
+        "passed": true,
+        "duration": 12568,
+        "timestamp": "2026-04-09T08:03:47.406Z",
+        "runId": "run-1775721811812",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 41562,
+        "timestamp": "2026-04-09T08:11:33.834Z",
+        "runId": "run-1775722248809",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 15573,
+        "timestamp": "2026-04-09T08:12:05.292Z",
+        "runId": "run-1775722306544",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775717961911",
+      "timestamp": "2026-04-09T06:59:21.911Z",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 77979,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775721811812",
+      "timestamp": "2026-04-09T08:03:31.812Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 15594,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775722248809",
+      "timestamp": "2026-04-09T08:10:48.809Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 1,
+      "duration": 45024,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775722306544",
+      "timestamp": "2026-04-09T08:11:46.544Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 18748,
+      "passRate": 100
+    }
+  ],
+  "runFiles": {
+    "run-1775717961911": "./history-runs/run-1775717961911.json",
+    "run-1775721811812": "./history-runs/run-1775721811812.json",
+    "run-1775722248809": "./history-runs/run-1775722248809.json",
+    "run-1775722306544": "./history-runs/run-1775722306544.json"
+  }
+}

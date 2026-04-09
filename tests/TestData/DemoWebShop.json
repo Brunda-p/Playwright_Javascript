@@ -1,0 +1,27 @@
+[
+    {
+      "mail": "brun@gmail.com", 
+      "Password": "Brunda",
+      "exp_result":"Log out"
+    },
+    { 
+        "mail": "brun@gmail.com", 
+        "Password": "jnaj",
+        "exp_result":"The credentials provided are incorrect"
+    },
+    { 
+        "mail": "Admin11@gmail.com", 
+        "Password": "Brunda",
+        "exp_result":"The credentials provided are incorrect"
+    },
+    { 
+        "mail": "brun@gmail.com", 
+        "Password": "",
+        "exp_result":"The credentials provided are incorrect"
+    },
+    { 
+        "mail": "", 
+        "Password": "Brunda",
+        "exp_result":"No customer account found"
+    }
+]

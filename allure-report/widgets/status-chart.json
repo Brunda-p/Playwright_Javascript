@@ -1,0 +1,1 @@
+[{"uid":"688ec2eea5d32a29","name":"test @smoke","time":{"start":1775722715688,"stop":1775722797232,"duration":81544},"status":"passed","severity":"normal"},{"uid":"8aa942eb222404ba","name":"Update user and verify changes @smoke","time":{"start":1775722798595,"stop":1775722895605,"duration":97010},"status":"failed","severity":"normal"}]

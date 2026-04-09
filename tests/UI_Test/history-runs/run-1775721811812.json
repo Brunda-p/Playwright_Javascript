@@ -1,0 +1,87 @@
+{
+  "runId": "run-1775721811812",
+  "timestamp": "2026-04-09T08:03:31.812Z",
+  "tests": {
+    "[chrome] orangelogin.spec.js::test": {
+      "testId": "[chrome] orangelogin.spec.js::test",
+      "title": "test",
+      "file": "orangelogin.spec.js",
+      "status": "passed",
+      "duration": 12568,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 344,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 36,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 349,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 3912,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click getByRole('textbox', { name: 'Username' })",
+          "duration": 404,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 29,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('textbox', { name: 'Password' })",
+          "duration": 71,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 19,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 73,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('banner').getByRole('img', { name: 'profile picture' })",
+          "duration": 93,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('menuitem', { name: 'Logout' })",
+          "duration": 2862,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 185,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\orangelogin-test-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] orangelogin.spec.js____test-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}
